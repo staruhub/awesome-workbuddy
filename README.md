@@ -98,6 +98,7 @@
 - [WorkBuddy 接入公众号教程](https://gptprozh.com/notes/workbuddy) - 通过 wechat_oa_api_mcp 实现一句话生成文章、自动排版、推送草稿箱.
 - [WorkBuddy 企业微信玩龙虾实操](https://www.aixq.cc/9898.html) - 企微接入手把手教学，附 2026 年发帖领 Credits 活动攻略（最高 48000 Credits）.
 - [WorkBuddy × 李未可 X-AI 记忆眼镜](https://view.inews.qq.com/a/20260718A057YA00) - WAIC 2026 发布的首款 WorkBuddy 硬件生态产品：会议记录自动同步为长期工作记忆.
+- [OneFeedAPI 社媒查询连接器](https://github.com/onefeedapi/agent-integrations/tree/main/workbuddy/onefeedapi) - 在 WorkBuddy 中预览小红书选题查询费用，实时检索需密钥并按次计费.
 
 ## Community 社区与讨论
 
