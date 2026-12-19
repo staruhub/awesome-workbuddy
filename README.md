@@ -65,6 +65,7 @@
 - [WorkBuddy 从入门到精通（掘金）](https://juejin.cn/post/7620801241318506537) - 界面模块拆解、Craft / Auto / Skills 三种模式与「养虾记录」成就系统介绍.
 - [海外版下载安装使用指南](https://www.tencentcloud.com/techpedia/144100?lang=zh) - TencentCloud 官方出品的海外版上手教程，中英双语.
 - [Skills 完全上手指南](https://xmsumi.com/detail/2691) - 从 30+ 预设技能到外部技能市场，教你搭建个人 AI 工作流.
+- [用 WorkBuddy 把会议纪要整理成 Excel 待办表](https://www.smzdai.com/tools/workbuddy) - 附虚构纪要和预期表格，练习如何处理会上改期和未定截止日期的任务.
 
 ## Deep Dives & Reviews 深度拆解与评测
 
