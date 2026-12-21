@@ -65,6 +65,7 @@
 - [WorkBuddy 从入门到精通（掘金）](https://juejin.cn/post/7620801241318506537) - 界面模块拆解、Craft / Auto / Skills 三种模式与「养虾记录」成就系统介绍.
 - [海外版下载安装使用指南](https://www.tencentcloud.com/techpedia/144100?lang=zh) - TencentCloud 官方出品的海外版上手教程，中英双语.
 - [Skills 完全上手指南](https://xmsumi.com/detail/2691) - 从 30+ 预设技能到外部技能市场，教你搭建个人 AI 工作流.
+- [WorkBuddy 自定义模型配置指南](https://docs.acedata.cloud/zh-Hans/guides/coding/workbuddy) - 演示如何填写模型 ID、切换 Chat Completions 协议并排查 401 和 404，调用按量计费.
 
 ## Deep Dives & Reviews 深度拆解与评测
 
