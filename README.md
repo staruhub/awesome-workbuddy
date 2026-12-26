@@ -48,6 +48,7 @@
 - [Tencent/workbuddy-bench](https://github.com/Tencent/workbuddy-bench) - 查看办公文件、网页和代码等任务的样例与自动评分方法.
 - [WorkBuddy 官网（海外版）](https://www.workbuddy.ai/) - 下载海外客户端，查看当地可用的功能与服务.
 - [海外版英文文档](https://www.workbuddy.ai/docs/workbuddy/Overview) - 按英文界面查找任务管理、文件处理和手机远程操作说明.
+- [WorkBuddy 企业旗舰版更新记录](https://cloud.tencent.com/document/product/1831/134324) - 在腾讯云文档按版本核对企业旗舰版新增功能与修复，适合团队升级前查阅.
 
 ## Skills & Plugins 技能与插件
 
@@ -96,6 +97,7 @@
 - [海外版安装指南](https://www.tencentcloud.com/techpedia/144100?lang=zh) - 按中文说明安装和使用海外版，账号与权益以海外版页面为准.
 - [用 WorkBuddy 把会议纪要整理成 Excel 待办表](https://www.smzdai.com/tools/workbuddy) - 附虚构纪要和预期表格，练习如何处理会上改期和未定截止日期的任务.
 - [Ace Data Cloud 自定义模型接入与排错](https://docs.acedata.cloud/zh-Hans/guides/coding/workbuddy) - 核对模型 ID 和接口路径，排查 401 与 404，调用需密钥，按用量或套餐计费.
+- [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy) - 用 Python 搭建类似 WorkBuddy 的桌面助手，学习工具调用、记忆与权限管理.
 
 ## Deep Dives & Reviews 深度拆解与评测
 
@@ -131,6 +133,7 @@
 - [WorkBuddy Board](https://github.com/b52tot/workbuddy-board) - Windows 桌面看板，通过 MCP 跟踪任务进度，长时间未更新的任务会标黄.
 - [OneFeedAPI 社媒查询连接器](https://github.com/onefeedapi/agent-integrations/tree/main/workbuddy/onefeedapi) - 可先预览小红书选题查询费用，实查需密钥，查询参数发往 OneFeedAPI 并按次计费.
 - [Workbuddian](https://github.com/jiang198012/workbuddian) - 在 Obsidian 里引用笔记并核对改动，需登录国内版桌面端，升级后可能需要适配.
+- [飞书智能体应用接入 WorkBuddy](https://www.feishu.cn/content/article/7651905073454304222) - 飞书官方演示创建应用、配置长连接和排查收不到消息的问题，需相应应用权限.
 
 ## Community 社区与讨论
 
