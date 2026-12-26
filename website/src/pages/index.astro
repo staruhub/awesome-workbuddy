@@ -17,12 +17,14 @@ const promptsHref = withBase(base, '/prompts/');
 
 const CONTRIBUTORS = [
   { login: 'staruhub', name: 'staruhub', role: '仓库维护者' },
-  { login: 'Tencent', name: 'Tencent', role: '官方评测基准' },
+  { login: 'Tencent', name: 'Tencent', role: '评测与开源工具' },
   { login: 'TencentEdgeOne', name: 'TencentEdgeOne', role: '建站 Prompt 池' },
-  { login: 'shuangying0001-beep', name: 'shuangying0001', role: '22 个实战 Skills' },
-  { login: 'Ldxs001', name: 'Ldxs001', role: '20+ 自研技能' },
-  { login: 'cnproduct', name: 'cnproduct', role: '公众号发布技能' },
-  { login: 'pipixia-run', name: 'pipixia-run', role: 'Agent 行为铁律' },
+  { login: 'shuangying0001-beep', name: 'shuangying0001', role: '办公与内容技能' },
+  { login: 'Ldxs001', name: 'Ldxs001', role: '项目估算与绘图' },
+  { login: 'sunkeke-ai', name: 'sunkeke-ai', role: '公众号写作技能' },
+  { login: 'clancy-feng', name: 'clancy-feng', role: '本地用量分析' },
+  { login: 'b52tot', name: 'b52tot', role: '桌面任务看板' },
+  { login: 'pipixia-run', name: 'pipixia-run', role: '智能体行为指南' },
   { login: 'AlephAITech', name: 'AlephAITech', role: '实战蓝皮书' },
   { login: 'gtskevin', name: 'gtskevin', role: '问卷量表 Skill' },
   { login: 'reallysix', name: 'reallysix', role: '五事七计决策' },
@@ -32,12 +34,13 @@ const CONTRIBUTORS = [
 ];
 
 const FAQS = [
-  { q: 'WorkBuddy 是什么？免费吗？', a: 'WorkBuddy 是腾讯出品的桌面 AI 办公智能体：说出要求，它自主规划、调用工具、生成文件，过程与结果都留给你审核。免费开始，新用户注册即送 Credits，发帖等社区活动还可额外领取。' },
-  { q: 'WorkBuddy 和 CodeBuddy 有什么区别？', a: 'CodeBuddy 面向开发者，聚焦写代码；WorkBuddy 面向所有职场人，覆盖调研、报表、PPT、纪要等全场景办公。两者同属腾讯「Buddy 家族」，可以配合使用。' },
-  { q: 'OpenClaw 的技能能直接用吗？', a: '可以。WorkBuddy 兼容 OpenClaw 的 Skill 格式，ClawHub 上数千个技能可检索安装；Claude Code 生态的 Skill 也大量互通，本清单的「相关列表」板块有入口。' },
-  { q: '怎么安装一个 Skill？', a: '两条路：在应用内技能市场直接搜索安装；或下载 SKILL.md / ZIP 后放入技能目录。不会命令行也没关系，清单里多个仓库附有手把手的 WorkBuddy 安装指南。' },
-  { q: '支持哪些系统和平台？', a: '客户端支持 Windows 与 macOS，官网自动识别系统。还可接入微信、企业微信、飞书、钉钉，海外版支持 Slack / Telegram / Discord，手机发指令电脑干活。' },
-  { q: '如何向这份清单提交资源？', a: '在 GitHub 仓库发起 PR：附上链接、一句话描述和所属分类即可。先读 CONTRIBUTING.md；只要资源确实有用，自荐也欢迎。清单以 CC0 发布，可自由转载。' },
+  { q: 'WorkBuddy 能做什么？可以免费用吗？', a: '可以用它整理会议纪要、清洗表格或生成汇报材料。国内个人版有免费体验版。基础积分和限时加赠分开计算，具体看「官方资源」里的「个人版定价与权益」。' },
+  { q: '怎么查哪次任务用了多少积分？', a: '在客户端的「设置 → 套餐与积分」查看订阅状态。要核对单次任务或模型用量，登录官网，打开「个人中心 → 套餐与用量 → 积分消耗明细」。' },
+  { q: '旧教程里的 CodeBuddy 去哪了？', a: 'CodeBuddy 已更名为 WorkBuddy Code，主要用于编程。日常办公用 WorkBuddy。企业要把自建智能体托管到云端，可以看 WorkBuddy Managed Agents。' },
+  { q: '在哪些设备上能用？', a: '国内官网提供 Windows、macOS、Linux 和鸿蒙电脑版。手机可以用 iOS、Android、鸿蒙客户端或微信小程序。具体系统版本和安装包以官网为准。' },
+  { q: '用手机派任务，电脑需要开着吗？', a: '选择「云端工作」时，电脑可以关机。要处理只存在电脑里的文件，选择「连接电脑」，并让电脑保持在线、桌面客户端保持运行。' },
+  { q: '怎么安装技能？其他平台的技能能用吗？', a: '可以从技能市场安装，或通过「添加技能 → 上传技能」导入本地包。来自 OpenClaw 等社区的技能可能依赖特定工具。先看脚本、依赖和数据去向，再用样例文件测试。' },
+  { q: '如何向这份清单提交资源？', a: '先读仓库里的 CONTRIBUTING.md，再提交 PR，附上链接、分类和一句话用途。需要登录、付费或授权的地方请写清楚。' },
 ];
 
 // Build-time view models from the two canonical repository sources.
@@ -150,7 +153,7 @@ const chipDefs = [
         </h1>
 
         <p id="wb-hero-copy" style="max-width:660px; margin:30px auto 0; font-size:17px; line-height:1.85; color:var(--t2); text-wrap:pretty;">
-          腾讯 WorkBuddy 生态资源精选清单。官方资源、技能插件、提示词工作流、教程、评测与对比，一站式收录，持续更新。
+          查官方文档，找能直接用的技能和提示词，看看别人怎样用 WorkBuddy 做报表、写周报、交付项目。
         </p>
 
         <div style="display:flex; justify-content:center; gap:14px; margin-top:38px; flex-wrap:wrap;">
@@ -226,7 +229,7 @@ const chipDefs = [
           <div>
             <div style="font-family:'JetBrains Mono',monospace; font-size:12px; color:#12B981; margin-bottom:14px;">PROMPT LIBRARY</div>
             <h2 data-h2="1" style="margin:0; font-family:'Archivo','Noto Sans SC',sans-serif; font-weight:900; font-size:46px; letter-spacing:-0.035em; line-height:1.06;">{promptTotal} 条工作提效 Prompts</h2>
-            <p style="margin:16px 0 0; max-width:620px; font-size:15.5px; line-height:1.8; color:#9BA5A2;">{Object.keys(promptData.counts).length} 大办公场景各 10 条，覆盖调研、报表、PPT、纪要、开发、运营，可直接粘贴给 WorkBuddy 抄作业。</p>
+            <p style="margin:16px 0 0; max-width:620px; font-size:15.5px; line-height:1.8; color:#9BA5A2;">{Object.keys(promptData.counts).length} 大办公场景各 10 条，覆盖调研、报表、PPT、纪要、开发、运营，每条都附预期交付物和使用技巧。</p>
           </div>
           <a href={promptsHref} style="display:inline-flex; align-items:center; gap:9px; background:#12B981; color:#fff; font-size:14.5px; font-weight:700; padding:14px 26px; border-radius:12px;">查看全部 {promptTotal} 条 →</a>
         </div>
@@ -285,8 +288,8 @@ const chipDefs = [
         <div>
           <div style="font-family:'JetBrains Mono',monospace; font-size:12px; color:#12B981; margin-bottom:14px;">ENGLISH</div>
           <h2 data-h2="1" style="margin:0; font-family:'Archivo',sans-serif; font-weight:900; font-size:44px; line-height:1.02; letter-spacing:-0.035em;">About this list</h2>
-          <p style="margin:20px 0 0; font-size:15.5px; line-height:1.85; color:var(--t2); text-wrap:pretty;">A curated, community-maintained index of the Tencent WorkBuddy ecosystem — official resources, skills and plugins, prompt workflows, tutorials, in-depth reviews, comparisons and integrations. Everything is checked by hand and updated as the ecosystem moves.</p>
-          <p style="margin:16px 0 0; font-size:15.5px; line-height:1.85; color:var(--t2); text-wrap:pretty;">WorkBuddy is Tencent's desktop AI work agent: it plans a task, calls tools, produces real files, and leaves the process auditable. It is compatible with the OpenClaw skill format, so a large part of that ecosystem works here too.</p>
+          <p style="margin:20px 0 0; font-size:15.5px; line-height:1.85; color:var(--t2); text-wrap:pretty;">Explore official guides, community skills, workflows and hands-on reviews for Tencent WorkBuddy. The prompt library includes saved examples you can preview without running a model.</p>
+          <p style="margin:16px 0 0; font-size:15.5px; line-height:1.85; color:var(--t2); text-wrap:pretty;">WorkBuddy handles office tasks on desktop and mobile. WorkBuddy Code, formerly CodeBuddy, focuses on software development. Check each third-party skill’s dependencies and permissions before installing it.</p>
           <div style="display:flex; gap:12px; margin-top:30px; flex-wrap:wrap;">
             <a href="https://github.com/staruhub/awesome-workbuddy" data-inkbtn="1" style="display:inline-flex; align-items:center; gap:9px; background:#0B0F0E; color:#fff; font-size:14.5px; font-weight:700; padding:14px 26px; border-radius:12px;">★ Star on GitHub</a>
             <a href="https://www.workbuddy.ai/" style="display:inline-flex; align-items:center; gap:9px; background:var(--card); border:1px solid var(--line); color:var(--ink); font-size:14.5px; font-weight:700; padding:14px 26px; border-radius:12px;">Global site ↗</a>
@@ -345,7 +348,8 @@ const chipDefs = [
           <div style="display:flex; flex-direction:column; gap:10px; font-size:13.5px; color:var(--t3);">
             <a href="https://www.workbuddy.cn/" style="color:var(--t3);">WorkBuddy 国内版</a>
             <a href="https://www.workbuddy.ai/" style="color:var(--t3);">WorkBuddy 海外版</a>
-            <a href="https://www.workbuddy.ai/docs/workbuddy/" style="color:var(--t3);">官方文档</a>
+            <a href="https://www.workbuddy.cn/docs/workbuddy/Overview" style="color:var(--t3);">中文文档</a>
+            <a href="https://www.workbuddy.cn/docs/workbuddy/Changelog" style="color:var(--t3);">官方更新日志</a>
           </div>
         </div>
         <div style="background:var(--card); border:1px solid var(--line); border-radius:14px; padding:24px;">
