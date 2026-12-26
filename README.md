@@ -127,6 +127,7 @@
 - [腾讯地图文旅管家](https://lbs.qq.com/article?id=1274) - 用腾讯地图技能与 MCP 查询地点、规划行程，跟做需申请地图密钥.
 - [WorkBuddy 与 uTools MCP](https://sspai.com/post/113018) - uTools 团队演示如何把 PDF、截图和笔记整理成会前速览.
 - [WorkBuddy Board](https://github.com/b52tot/workbuddy-board) - Windows 桌面看板，通过 MCP 跟踪任务进度，长时间未更新的任务会标黄.
+- [OneFeedAPI 社媒查询连接器](https://github.com/onefeedapi/agent-integrations/tree/main/workbuddy/onefeedapi) - 可先预览小红书选题查询费用，实查需密钥，查询参数发往 OneFeedAPI 并按次计费.
 
 ## Community 社区与讨论
 
@@ -141,6 +142,7 @@
 - [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) - 按场景查找 OpenClaw 技能，先确认所需工具在 WorkBuddy 中可用.
 - [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) - 参考其他作者如何写技能和工作流，区分通用步骤与客户端专属指令.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - 按服务查找 MCP 实现，再对照 WorkBuddy 连接器指南核实接入方式.
+- [sandbaseai/awesome-workbuddy](https://github.com/sandbaseai/awesome-workbuddy) - 中英双语目录，附上手示例、许可证标注及技能权限和数据流检查清单.
 
 ## Contributing
 
