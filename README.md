@@ -92,6 +92,8 @@
 - [Git 分支与并行开发](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Worktree-Task) - 用独立工作目录并行修改同一仓库，减少不同任务之间的干扰.
 - [WorkBuddy 实战蓝皮书](https://github.com/AlephAITech/WorkBuddyGuide) - 按章节学习文件处理、技能开发、自动化与多智能体协作.
 - [海外版安装指南](https://www.tencentcloud.com/techpedia/144100?lang=zh) - 按中文说明安装和使用海外版，账号与权益以海外版页面为准.
+- [用 WorkBuddy 把会议纪要整理成 Excel 待办表](https://www.smzdai.com/tools/workbuddy) - 附虚构纪要和预期表格，练习如何处理会上改期和未定截止日期的任务.
+- [Ace Data Cloud 自定义模型接入与排错](https://docs.acedata.cloud/zh-Hans/guides/coding/workbuddy) - 核对模型 ID 和接口路径，排查 401 与 404，调用需密钥，按用量或套餐计费.
 
 ## Deep Dives & Reviews 深度拆解与评测
 
