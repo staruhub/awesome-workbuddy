@@ -14,7 +14,7 @@
 
 **WorkBuddy** 是腾讯的 AI 工作台。你可以让它清洗销售表、整理会议纪要，或把每周重复的工作做成技能和定时任务。
 
-第一次用，先看[上手指南](#tutorials--guides-教程与上手指南)。已有具体任务，可以[按分类浏览资源](https://staruhub.github.io/awesome-workbuddy/)或[按场景挑提示词](https://staruhub.github.io/awesome-workbuddy/prompts/)。提示词页面的「试运行」回放已保存的示例，不会调用模型。
+第一次用，建议从「教程与上手指南」里的「开启第一个任务」开始。也可以[按分类浏览资源](https://staruhub.github.io/awesome-workbuddy/)或[按场景挑提示词](https://staruhub.github.io/awesome-workbuddy/prompts/)。提示词页面的「试运行」回放已保存的示例，不会调用模型。
 
 **2026 年 12 月 26 日整理** · 旧教程中的 CodeBuddy 已[更名为 WorkBuddy Code](https://www.workbuddy.cn/docs/ide/release-notes/release-notes)，主要用于编程。查办公版的功能、灰度进度和套餐权益，请看下方官方资源。
 
@@ -51,9 +51,10 @@
 
 ## Skills & Plugins 技能与插件
 
-- [技能市场与本地导入](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market) - 从市场安装、上传自己的技能包，或在新会话中验证开关是否生效.
-- [SkillHub](https://skillhub.cn/) - 按用途查找社区技能，选好后在 WorkBuddy 技能市场核对并安装.
+- [技能市场与本地导入](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market) - 在市场里找 SkillHub 技能、导入本地包，或在新会话里验证开关是否生效.
+- [办公文档四件套](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Office-Document-Suite) - 按格式选择技能，提取 PDF 表格、整理 Word 纪要、制作 PPT 或清洗 Excel.
 - [技能包开发规范](https://open.workbuddy.cn/docs/skill) - 对照 SKILL.md 必填字段和目录结构，排查上传后解析失败的原因.
+- [Skill Scanner](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Skill-Scanner) - 安装第三方技能之前，先检查可疑依赖、脚本和写在配置中的私人信息.
 - [专家与专家团](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Expert-Center) - 为重复任务配置专门角色，或让多个专家分工协作.
 - [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) - 让智能体使用已登录的浏览器操作网页，安装前先确认账号权限范围.
 - [Tencent/AdMuse](https://github.com/Tencent/Admuse) - 用商品图和参考样片制作广告与可编辑工程，生成新镜头需另配工具.
@@ -62,7 +63,6 @@
 - [Keke WeChat Article Studio](https://github.com/sunkeke-ai/keke-wechat-article-studio1) - 从选题写到公众号排版稿，配置公众号接口后可创建草稿.
 - [awesome-website-prompts-and-skills](https://github.com/TencentEdgeOne/awesome-website-prompts-and-skills) - 浏览 WorkBuddy 与腾讯 EdgeOne 建站挑战赛的提示词、技能和示例.
 - [survey-scale-review](https://github.com/gtskevin/survey-scale-review) - 审查翻译或改写过的问卷量表，附 WorkBuddy 安装指南.
-- [7q-decision-skill](https://github.com/reallysix/7q-decision-skill) - 用「五事七计」拆解决策问题，建议只参考提问框架，打包方式看官方规范.
 
 ## Prompts & Workflows 提示词与工作流
 
