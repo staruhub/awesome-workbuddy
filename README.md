@@ -63,6 +63,8 @@
 - [Keke WeChat Article Studio](https://github.com/sunkeke-ai/keke-wechat-article-studio1) - 从选题写到公众号排版稿，配置公众号接口后可创建草稿.
 - [awesome-website-prompts-and-skills](https://github.com/TencentEdgeOne/awesome-website-prompts-and-skills) - 浏览 WorkBuddy 与腾讯 EdgeOne 建站挑战赛的提示词、技能和示例.
 - [survey-scale-review](https://github.com/gtskevin/survey-scale-review) - 审查翻译或改写过的问卷量表，附 WorkBuddy 安装指南.
+- [workbuddy-xhs-skills](https://github.com/jackbauerxu/workbuddy-xhs-skills) - 把小红书选题、图文拆页、发布排期和数据复盘拆成可单独使用的技能.
+- [Cordys CRM Skills](https://github.com/1Panel-dev/CordysCRM-skills) - 查询客户跟进和商机进展，需配置 Cordys CRM 服务地址和 API 密钥.
 
 ## Prompts & Workflows 提示词与工作流
 
@@ -128,6 +130,7 @@
 - [WorkBuddy 与 uTools MCP](https://sspai.com/post/113018) - uTools 团队演示如何把 PDF、截图和笔记整理成会前速览.
 - [WorkBuddy Board](https://github.com/b52tot/workbuddy-board) - Windows 桌面看板，通过 MCP 跟踪任务进度，长时间未更新的任务会标黄.
 - [OneFeedAPI 社媒查询连接器](https://github.com/onefeedapi/agent-integrations/tree/main/workbuddy/onefeedapi) - 可先预览小红书选题查询费用，实查需密钥，查询参数发往 OneFeedAPI 并按次计费.
+- [Workbuddian](https://github.com/jiang198012/workbuddian) - 在 Obsidian 里引用笔记并核对改动，需登录国内版桌面端，升级后可能需要适配.
 
 ## Community 社区与讨论
 
