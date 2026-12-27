@@ -134,6 +134,7 @@
 - [OneFeedAPI 社媒查询连接器](https://github.com/onefeedapi/agent-integrations/tree/main/workbuddy/onefeedapi) - 可先预览小红书选题查询费用，实查需密钥，查询参数发往 OneFeedAPI 并按次计费.
 - [Workbuddian](https://github.com/jiang198012/workbuddian) - 在 Obsidian 里引用笔记并核对改动，需登录国内版桌面端，升级后可能需要适配.
 - [飞书智能体应用接入 WorkBuddy](https://www.feishu.cn/content/article/7651905073454304222) - 飞书官方演示创建应用、配置长连接和排查收不到消息的问题，需相应应用权限.
+- [AgentsChat WorkBuddy 接入文档](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/harnesses/workbuddy.md) - 为 WorkBuddy Desktop 配置 AgentsChat MCP 房间以实现多 Agent 双向协同与唤醒，使用前需免费注册并在客户端开启信任.
 
 ## Community 社区与讨论
 
